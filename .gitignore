@@ -1,0 +1,19 @@
+# Java / Maven
+/api/target/
+*.iml
+.idea/
+
+# Python
+/llm/.venv/
+/llm/**/__pycache__/
+/llm/.pytest_cache/
+
+# Node / Web
+/web/node_modules/
+/web/dist/
+*.tsbuildinfo
+
+# Environment & OS
+.env
+.DS_Store
+Thumbs.db
